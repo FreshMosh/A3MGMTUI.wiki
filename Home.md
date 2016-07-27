@@ -6,5 +6,4 @@ So lets get things straight:
     The target of this project is to deliver an easy-to-use 
     GUI-Based program to manage ArmA 3 Servers and 
     corresponding tasks. 
-    
-    Therefore this 
+
