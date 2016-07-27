@@ -1,1 +1,1 @@
-#####Welcome to the A3MGMTUI wiki!
+#Welcome to the A3MGMTUI wiki!
